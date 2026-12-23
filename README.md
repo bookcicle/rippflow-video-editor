@@ -1,5 +1,11 @@
 # Rippflow video editor
 
+> [!IMPORTANT]
+> Development moved to [Rippflow Examples → Video editor](https://github.com/bookcicle/rippflow-examples/tree/main/examples/video-editor).
+> Use the new guide for installation, updates and issues. Existing users should
+> follow the [migration steps](https://github.com/bookcicle/rippflow-examples/tree/main/examples/video-editor#moving-an-existing-installation)
+> to preserve the watcher queue. The instructions below describe the historical standalone version.
+
 Local editorial review for OBS. Rippflow drives ten phases. A separate local Rippflow workflow can render human-approved cuts, trims and blurs. No automatic publishing, upload, accounts or remote deployment.
 
 ```mermaid
